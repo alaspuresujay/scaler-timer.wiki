@@ -3,5 +3,5 @@
 </br>
 </p>
 <p align="center">
-The source code for this website is <a href="https://github.com/alaspuresujay/scaler-timer">[available on GitHub]</a>  under the <a href="http://opensource.org/licenses/mit-license.html">[MIT license.]</a>
+The source code for this extension is <a href="https://github.com/alaspuresujay/scaler-timer">[available on GitHub]</a>  under the <a href="http://opensource.org/licenses/mit-license.html">[MIT license.]</a>
 </p>
